@@ -1,0 +1,157 @@
+{
+ "name": "Blue Spruce",
+ "asset": "Blue_Spruce",
+ "species": "Blue Spruce",
+ "lods": [
+  {
+   "lod": 0,
+   "profile": "game",
+   "file": "SM_Blue_Spruce_LOD0.fbx",
+   "triangles": 33110,
+   "vertices": 47421,
+   "bytes": 1732908
+  },
+  {
+   "lod": 1,
+   "profile": "mobile",
+   "file": "SM_Blue_Spruce_LOD1.fbx",
+   "triangles": 8790,
+   "vertices": 14352,
+   "bytes": 548444
+  }
+ ],
+ "parts": {
+  "bark": {
+   "textures": {
+    "BC": "T_Blue_Spruce_Bark_BC.png",
+    "N": "T_Blue_Spruce_Bark_N.png",
+    "ORM": "T_Blue_Spruce_Bark_ORM.png"
+   },
+   "masked": false,
+   "size": [
+    512,
+    512
+   ]
+  },
+  "leaf": {
+   "textures": {
+    "BC": "T_Blue_Spruce_Leaf_BC.png",
+    "N": "T_Blue_Spruce_Leaf_N.png",
+    "ORM": "T_Blue_Spruce_Leaf_ORM.png"
+   },
+   "masked": true,
+   "size": [
+    512,
+    512
+   ]
+  }
+ },
+ "recipe": {
+  "seed": 755,
+  "detail": "balanced",
+  "barkType": "scaly",
+  "weathering": 0.43,
+  "spots": 0.12,
+  "lean": 0,
+  "irregularity": 0.5,
+  "habit": "natural",
+  "height": 14,
+  "radius": 0.28,
+  "bend": 0.055,
+  "flare": 0.65,
+  "branches": 53,
+  "start": 0.08,
+  "spread": 0.245,
+  "lift": 0.14,
+  "twist": 0.54,
+  "forks": 8,
+  "density": 1.27,
+  "leafSize": 0.29,
+  "droop": 0.32,
+  "shape": "needle",
+  "leaf": "#508678",
+  "tips": "#b2d1bc",
+  "bark": "#816953",
+  "ridges": 1,
+  "barkScale": 1,
+  "scars": 0.28,
+  "lichen": 0.35,
+  "roughness": 0.83,
+  "veins": 0.43,
+  "variation": 0.6,
+  "resolution": 512,
+  "barkResolution": 0,
+  "leafWidth": null,
+  "leafBend": null,
+  "leafRibs": null,
+  "leafTeeth": null,
+  "leafLobes": null,
+  "lobeDepth": null,
+  "leafPairs": null,
+  "pinnae": null,
+  "leafFingers": null,
+  "needleBundle": null,
+  "needleRise": null,
+  "scaleRows": null,
+  "leafForm": "native",
+  "margin": "native",
+  "toothDepth": 0.05,
+  "asymmetry": 0,
+  "apex": 0,
+  "basalNotch": 0,
+  "splitTip": 0,
+  "taper": 0,
+  "venation": "native",
+  "veinWidth": 1,
+  "arrangement": "native",
+  "whorlSize": 4,
+  "leafSpacing": 1,
+  "terminalLeaf": "native",
+  "leafCurl": 0,
+  "leafTwist": 0,
+  "leafFold": 0,
+  "leafCup": 0,
+  "leafAge": 1,
+  "leafSource": "native",
+  "leafRoughness": 0.48,
+  "underside": "#d8ebbc",
+  "undersideMix": 0.15,
+  "transmission": 0.51,
+  "organ": "native",
+  "organDensity": 0.12,
+  "organSize": 1,
+  "organColour": "#e5b149",
+  "grooveScale": 1,
+  "grooveDepth": 1,
+  "grainLean": 0,
+  "peelLift": 0.65,
+  "peelAmount": 0.45,
+  "barkTransition": 1,
+  "twigSmooth": 0.45,
+  "youngBark": "#b9aa8c",
+  "species": "Blue Spruce",
+  "leafOpacity": 1
+ },
+ "bounds_m": {
+  "min": [
+   -4.849,
+   -0.2,
+   -4.755
+  ],
+  "max": [
+   4.668,
+   14.162,
+   5.187
+  ]
+ },
+ "height_m": 14.16,
+ "crown_diameter_m": 9.94,
+ "collision": {
+  "radius_cm": 44.8,
+  "height_cm": 300.0
+ },
+ "material_slots": [
+  "Blue_Spruce_Bark",
+  "Blue_Spruce_Leaf"
+ ]
+}

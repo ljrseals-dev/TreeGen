@@ -1,0 +1,157 @@
+{
+ "name": "Norway Spruce",
+ "asset": "Norway_Spruce",
+ "species": "Norway Spruce",
+ "lods": [
+  {
+   "lod": 0,
+   "profile": "game",
+   "file": "SM_Norway_Spruce_LOD0.fbx",
+   "triangles": 27842,
+   "vertices": 39756,
+   "bytes": 1400028
+  },
+  {
+   "lod": 1,
+   "profile": "mobile",
+   "file": "SM_Norway_Spruce_LOD1.fbx",
+   "triangles": 7408,
+   "vertices": 12056,
+   "bytes": 444028
+  }
+ ],
+ "parts": {
+  "bark": {
+   "textures": {
+    "BC": "T_Norway_Spruce_Bark_BC.png",
+    "N": "T_Norway_Spruce_Bark_N.png",
+    "ORM": "T_Norway_Spruce_Bark_ORM.png"
+   },
+   "masked": false,
+   "size": [
+    512,
+    512
+   ]
+  },
+  "leaf": {
+   "textures": {
+    "BC": "T_Norway_Spruce_Leaf_BC.png",
+    "N": "T_Norway_Spruce_Leaf_N.png",
+    "ORM": "T_Norway_Spruce_Leaf_ORM.png"
+   },
+   "masked": true,
+   "size": [
+    512,
+    512
+   ]
+  }
+ },
+ "recipe": {
+  "seed": 2203,
+  "detail": "balanced",
+  "barkType": "scaly",
+  "weathering": 0.43,
+  "spots": 0.12,
+  "lean": 0,
+  "irregularity": 0.5,
+  "habit": "natural",
+  "height": 24,
+  "radius": 0.47,
+  "bend": 0.25,
+  "flare": 0.65,
+  "branches": 44,
+  "start": 0.17,
+  "spread": 0.26,
+  "lift": 0.12,
+  "twist": 0.54,
+  "forks": 8,
+  "density": 1.28,
+  "leafSize": 0.19,
+  "droop": 0.4,
+  "shape": "needle",
+  "leaf": "#163e26",
+  "tips": "#6a9636",
+  "bark": "#714535",
+  "ridges": 1.2,
+  "barkScale": 1,
+  "scars": 0.28,
+  "lichen": 0.35,
+  "roughness": 0.83,
+  "veins": 0.43,
+  "variation": 0.6,
+  "resolution": 512,
+  "barkResolution": 0,
+  "leafWidth": null,
+  "leafBend": null,
+  "leafRibs": null,
+  "leafTeeth": null,
+  "leafLobes": null,
+  "lobeDepth": null,
+  "leafPairs": null,
+  "pinnae": null,
+  "leafFingers": null,
+  "needleBundle": null,
+  "needleRise": null,
+  "scaleRows": null,
+  "leafForm": "native",
+  "margin": "native",
+  "toothDepth": 0.05,
+  "asymmetry": 0,
+  "apex": 0,
+  "basalNotch": 0,
+  "splitTip": 0,
+  "taper": 0,
+  "venation": "native",
+  "veinWidth": 1,
+  "arrangement": "native",
+  "whorlSize": 4,
+  "leafSpacing": 1,
+  "terminalLeaf": "native",
+  "leafCurl": 0,
+  "leafTwist": 0,
+  "leafFold": 0,
+  "leafCup": 0,
+  "leafAge": 1,
+  "leafSource": "native",
+  "leafRoughness": 0.48,
+  "underside": "#d8ebbc",
+  "undersideMix": 0.15,
+  "transmission": 0.51,
+  "organ": "native",
+  "organDensity": 0.12,
+  "organSize": 1,
+  "organColour": "#e5b149",
+  "grooveScale": 1,
+  "grooveDepth": 1,
+  "grainLean": 0,
+  "peelLift": 0.65,
+  "peelAmount": 0.45,
+  "barkTransition": 1,
+  "twigSmooth": 0.45,
+  "youngBark": "#b9aa8c",
+  "species": "Norway Spruce",
+  "leafOpacity": 1
+ },
+ "bounds_m": {
+  "min": [
+   -8.799,
+   0.0,
+   -8.179
+  ],
+  "max": [
+   7.29,
+   23.496,
+   8.28
+  ]
+ },
+ "height_m": 23.5,
+ "crown_diameter_m": 16.46,
+ "collision": {
+  "radius_cm": 41.4,
+  "height_cm": 300.0
+ },
+ "material_slots": [
+  "Norway_Spruce_Bark",
+  "Norway_Spruce_Leaf"
+ ]
+}
