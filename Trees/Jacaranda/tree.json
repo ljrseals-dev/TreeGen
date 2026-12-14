@@ -1,0 +1,157 @@
+{
+ "name": "Jacaranda",
+ "asset": "Jacaranda",
+ "species": "Jacaranda",
+ "lods": [
+  {
+   "lod": 0,
+   "profile": "game",
+   "file": "SM_Jacaranda_LOD0.fbx",
+   "triangles": 19056,
+   "vertices": 30287,
+   "bytes": 1009068
+  },
+  {
+   "lod": 1,
+   "profile": "mobile",
+   "file": "SM_Jacaranda_LOD1.fbx",
+   "triangles": 5568,
+   "vertices": 9840,
+   "bytes": 338716
+  }
+ ],
+ "parts": {
+  "bark": {
+   "textures": {
+    "BC": "T_Jacaranda_Bark_BC.png",
+    "N": "T_Jacaranda_Bark_N.png",
+    "ORM": "T_Jacaranda_Bark_ORM.png"
+   },
+   "masked": false,
+   "size": [
+    512,
+    512
+   ]
+  },
+  "leaf": {
+   "textures": {
+    "BC": "T_Jacaranda_Leaf_BC.png",
+    "N": "T_Jacaranda_Leaf_N.png",
+    "ORM": "T_Jacaranda_Leaf_ORM.png"
+   },
+   "masked": true,
+   "size": [
+    512,
+    512
+   ]
+  }
+ },
+ "recipe": {
+  "seed": 122,
+  "detail": "balanced",
+  "barkType": "furrowed",
+  "weathering": 0.5,
+  "spots": 0.25,
+  "lean": 0,
+  "irregularity": 0.5,
+  "habit": "natural",
+  "height": 10,
+  "radius": 0.35,
+  "bend": 0.85,
+  "flare": 0.65,
+  "branches": 17,
+  "start": 0.27,
+  "spread": 0.66,
+  "lift": 0.47,
+  "twist": 0.54,
+  "forks": 7,
+  "density": 1.35,
+  "leafSize": 0.26,
+  "droop": 0.12,
+  "shape": "bloom",
+  "leaf": "#48843c",
+  "tips": "#9265e2",
+  "bark": "#81705c",
+  "ridges": 1,
+  "barkScale": 1,
+  "scars": 0.43,
+  "lichen": 0.35,
+  "roughness": 0.88,
+  "veins": 0.68,
+  "variation": 0.6,
+  "resolution": 512,
+  "barkResolution": 0,
+  "leafWidth": null,
+  "leafBend": null,
+  "leafRibs": null,
+  "leafTeeth": null,
+  "leafLobes": null,
+  "lobeDepth": null,
+  "leafPairs": null,
+  "pinnae": null,
+  "leafFingers": null,
+  "needleBundle": null,
+  "needleRise": null,
+  "scaleRows": null,
+  "leafForm": "native",
+  "margin": "native",
+  "toothDepth": 0.05,
+  "asymmetry": 0,
+  "apex": 0,
+  "basalNotch": 0,
+  "splitTip": 0,
+  "taper": 0,
+  "venation": "native",
+  "veinWidth": 1,
+  "arrangement": "native",
+  "whorlSize": 4,
+  "leafSpacing": 1,
+  "terminalLeaf": "native",
+  "leafCurl": 0,
+  "leafTwist": 0,
+  "leafFold": 0,
+  "leafCup": 0,
+  "leafAge": 1,
+  "leafSource": "native",
+  "leafRoughness": 0.52,
+  "underside": "#d8ebbc",
+  "undersideMix": 0.15,
+  "transmission": 1,
+  "organ": "native",
+  "organDensity": 0.12,
+  "organSize": 1,
+  "organColour": "#e5b149",
+  "grooveScale": 1,
+  "grooveDepth": 1,
+  "grainLean": 0,
+  "peelLift": 0.65,
+  "peelAmount": 0.45,
+  "barkTransition": 1,
+  "twigSmooth": 0.39,
+  "youngBark": "#b9aa8c",
+  "species": "Jacaranda",
+  "leafOpacity": 1
+ },
+ "bounds_m": {
+  "min": [
+   -6.695,
+   0.0,
+   -5.215
+  ],
+  "max": [
+   5.62,
+   10.913,
+   6.18
+  ]
+ },
+ "height_m": 10.91,
+ "crown_diameter_m": 12.32,
+ "collision": {
+  "radius_cm": 30.4,
+  "height_cm": 300.0
+ },
+ "material_slots": [
+  "Jacaranda_Bark",
+  "Jacaranda_Leaf"
+ ]
+}

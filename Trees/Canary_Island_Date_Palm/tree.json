@@ -1,0 +1,157 @@
+{
+ "name": "Canary Island Date Palm",
+ "asset": "Canary_Island_Date_Palm",
+ "species": "Canary Island Date Palm",
+ "lods": [
+  {
+   "lod": 0,
+   "profile": "game",
+   "file": "SM_Canary_Island_Date_Palm_LOD0.fbx",
+   "triangles": 8300,
+   "vertices": 10996,
+   "bytes": 425580
+  },
+  {
+   "lod": 1,
+   "profile": "mobile",
+   "file": "SM_Canary_Island_Date_Palm_LOD1.fbx",
+   "triangles": 2804,
+   "vertices": 4196,
+   "bytes": 167100
+  }
+ ],
+ "parts": {
+  "bark": {
+   "textures": {
+    "BC": "T_Canary_Island_Date_Palm_Bark_BC.png",
+    "N": "T_Canary_Island_Date_Palm_Bark_N.png",
+    "ORM": "T_Canary_Island_Date_Palm_Bark_ORM.png"
+   },
+   "masked": false,
+   "size": [
+    512,
+    512
+   ]
+  },
+  "leaf": {
+   "textures": {
+    "BC": "T_Canary_Island_Date_Palm_Leaf_BC.png",
+    "N": "T_Canary_Island_Date_Palm_Leaf_N.png",
+    "ORM": "T_Canary_Island_Date_Palm_Leaf_ORM.png"
+   },
+   "masked": true,
+   "size": [
+    512,
+    512
+   ]
+  }
+ },
+ "recipe": {
+  "seed": 2629,
+  "detail": "balanced",
+  "barkType": "ringed",
+  "weathering": 0.42,
+  "spots": 0.25,
+  "lean": 0,
+  "irregularity": 0.5,
+  "habit": "natural",
+  "height": 12,
+  "radius": 0.52,
+  "bend": 0.13,
+  "flare": 0.65,
+  "branches": 49,
+  "start": 0.41,
+  "spread": 0.43,
+  "lift": 0.59,
+  "twist": 0.54,
+  "forks": 9,
+  "density": 1.45,
+  "leafSize": 0.35,
+  "droop": 0.39,
+  "shape": "frond",
+  "leaf": "#305421",
+  "tips": "#a9b94a",
+  "bark": "#8a6644",
+  "ridges": 1.7,
+  "barkScale": 0.72,
+  "scars": 0,
+  "lichen": 0.06,
+  "roughness": 0.74,
+  "veins": 0.68,
+  "variation": 0.6,
+  "resolution": 512,
+  "barkResolution": 0,
+  "leafWidth": null,
+  "leafBend": null,
+  "leafRibs": null,
+  "leafTeeth": null,
+  "leafLobes": null,
+  "lobeDepth": null,
+  "leafPairs": null,
+  "pinnae": null,
+  "leafFingers": null,
+  "needleBundle": null,
+  "needleRise": null,
+  "scaleRows": null,
+  "leafForm": "native",
+  "margin": "native",
+  "toothDepth": 0.05,
+  "asymmetry": 0,
+  "apex": 0,
+  "basalNotch": 0,
+  "splitTip": 0,
+  "taper": 0,
+  "venation": "native",
+  "veinWidth": 1,
+  "arrangement": "native",
+  "whorlSize": 4,
+  "leafSpacing": 1,
+  "terminalLeaf": "native",
+  "leafCurl": 0,
+  "leafTwist": 0,
+  "leafFold": 0,
+  "leafCup": 0,
+  "leafAge": 1,
+  "leafSource": "native",
+  "leafRoughness": 0.52,
+  "underside": "#d8ebbc",
+  "undersideMix": 0.15,
+  "transmission": 1,
+  "organ": "native",
+  "organDensity": 0.12,
+  "organSize": 1,
+  "organColour": "#e5b149",
+  "grooveScale": 1,
+  "grooveDepth": 1,
+  "grainLean": 0,
+  "peelLift": 0.65,
+  "peelAmount": 0.45,
+  "barkTransition": 1,
+  "twigSmooth": 0.16,
+  "youngBark": "#b9aa8c",
+  "species": "Canary Island Date Palm",
+  "leafOpacity": 1
+ },
+ "bounds_m": {
+  "min": [
+   -6.194,
+   0.0,
+   -6.538
+  ],
+  "max": [
+   5.542,
+   11.72,
+   5.707
+  ]
+ },
+ "height_m": 11.72,
+ "crown_diameter_m": 12.24,
+ "collision": {
+  "radius_cm": 57.4,
+  "height_cm": 300.0
+ },
+ "material_slots": [
+  "Canary_Island_Date_Palm_Bark",
+  "Canary_Island_Date_Palm_Leaf"
+ ]
+}
